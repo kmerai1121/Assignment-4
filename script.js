@@ -46,102 +46,102 @@ function isSelected(selectElement) {
     return selectElement.value !== "";
 }
 
-// form.addEventListener("submit", function (event) {
+form.addEventListener("submit", function (event) {
 
-//     clearErrors();
+    clearErrors();
 
-//     let valid = true;
+    let valid = true;
 
-//     const name =
-//         document.getElementById("name").value;
+    const name =
+        document.getElementById("name").value;
 
-//     const email =
-//         document.getElementById("email").value;
+    const email =
+        document.getElementById("email").value;
 
-//     const username =
-//         document.getElementById("username").value;
+    const username =
+        document.getElementById("username").value;
 
-//     const experience =
-//         document.getElementById("experience");
+    const experience =
+        document.getElementById("experience");
 
-//     const hours =
-//         document.getElementById("hours").value;
+    const hours =
+        document.getElementById("hours").value;
 
-//     const surveyDate =
-//         document.getElementById("surveyDate").value;
+    const surveyDate =
+        document.getElementById("surveyDate").value;
 
-//     if (!isNotEmpty(name)) {
-//         showError(
-//             "nameError",
-//             "Please enter your name."
-//         );
-//         valid = false;
-//     }
+    // if (!isNotEmpty(name)) {
+    //     showError(
+    //         "nameError",
+    //         "Please enter your name."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (!isNotEmpty(email)) {
-//         showError(
-//             "emailError",
-//             "Email is required."
-//         );
-//         valid = false;
-//     } else if (!isValidEmail(email)) {
-//         showError(
-//             "emailError",
-//             "Please enter a valid email."
-//         );
-//         valid = false;
-//     }
+    // if (!isNotEmpty(email)) {
+    //     showError(
+    //         "emailError",
+    //         "Email is required."
+    //     );
+    //     valid = false;
+    // } else if (!isValidEmail(email)) {
+    //     showError(
+    //         "emailError",
+    //         "Please enter a valid email."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (!isValidUsername(username)) {
-//         showError(
-//             "usernameError",
-//             "Username must be 4-15 letters/numbers only."
-//         );
-//         valid = false;
-//     }
+    // if (!isValidUsername(username)) {
+    //     showError(
+    //         "usernameError",
+    //         "Username must be 4-15 letters/numbers only."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (!hasCheckedRadio("device")) {
-//         showError(
-//             "deviceError",
-//             "Select a device."
-//         );
-//         valid = false;
-//     }
+    // if (!hasCheckedRadio("device")) {
+    //     showError(
+    //         "deviceError",
+    //         "Select a device."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (!hasCheckedCheckbox()) {
-//         showError(
-//             "techError",
-//             "Select at least one technology."
-//         );
-//         valid = false;
-//     }
+    // if (!hasCheckedCheckbox()) {
+    //     showError(
+    //         "techError",
+    //         "Select at least one technology."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (!isSelected(experience)) {
-//         showError(
-//             "experienceError",
-//             "Choose an experience level."
-//         );
-//         valid = false;
-//     }
+    // if (!isSelected(experience)) {
+    //     showError(
+    //         "experienceError",
+    //         "Choose an experience level."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (hours === "") {
-//         showError(
-//             "hoursError",
-//             "Enter daily usage hours."
-//         );
-//         valid = false;
-//     }
+    // if (hours === "") {
+    //     showError(
+    //         "hoursError",
+    //         "Enter daily usage hours."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (surveyDate === "") {
-//         showError(
-//             "dateError",
-//             "Select a date."
-//         );
-//         valid = false;
-//     }
+    // if (surveyDate === "") {
+    //     showError(
+    //         "dateError",
+    //         "Select a date."
+    //     );
+    //     valid = false;
+    // }
 
-//     if (!valid) {
-//         event.preventDefault();
-//     }
+    // if (!valid) {
+    //     event.preventDefault();
+    // }
 
-// });
+});
